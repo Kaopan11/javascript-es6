@@ -1,5 +1,10 @@
-function sum() {
+function sum(...result) {
   // Start coding here !
+  let sumResult = result.reduce((sum,currentNumber) => {
+    return  sum + currentNumber
+  })
+
+  return sumResult 
 }
 
 let result1 = sum(1, 2, 3, 4, 5, 6, 7, 8);

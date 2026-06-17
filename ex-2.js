@@ -13,5 +13,8 @@ let studentScores = {
 };
 
 // Start coding here
+function newStudentProfile(profile,scores){
+  return {...profile,scores}
+}
 
-console.log(newStudentProfile);
+console.log(newStudentProfile(studentProfile,studentScores));

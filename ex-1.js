@@ -1,4 +1,4 @@
-let studentProfile = {
+ let studentProfile = {
   name: "John",
   age: 20,
   scores: {
@@ -6,11 +6,15 @@ let studentProfile = {
   },
 };
 
+
 let additionalProperties = {
   photo: "https://placedog.net/500",
   hobbies: ["Football", "Coding"],
 };
 
 // Start coding here
+function newStudentProfile(profile,propertie){
+  return {...profile,...propertie}
+}
 
-console.log(newStudentProfile);
+console.log(newStudentProfile(studentProfile,additionalProperties));

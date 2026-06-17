@@ -10,5 +10,9 @@ let studentProfile = {
 let additionalHobbies = ["Painting", "Yoga"];
 
 // Start coding here
+function newStudentProfile(profile,newHobbies){
+ 
+  return {...profile,hobbies: [...profile.hobbies, ...newHobbies]}
+}
 
-console.log(newStudentProfile);
+console.log(newStudentProfile(studentProfile,additionalHobbies));
